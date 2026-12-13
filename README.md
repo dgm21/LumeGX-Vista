@@ -4,7 +4,7 @@
 
 **Windows x64 · RDNA 1 · English / Español / Português do Brasil**
 
-[**Download Vista 3.0.2 for Windows**](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.0.2/LumeGX-Vista-Community-3.0.2.zip) &nbsp; · &nbsp; [All releases](https://github.com/dgm21/LumeGX-Vista/releases) &nbsp; · &nbsp; [Report an issue](https://github.com/dgm21/LumeGX-Vista/issues)
+[**Download Vista 3.0.3 for Windows**](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.0.3/LumeGX-Vista-Community-3.0.3.zip) &nbsp; · &nbsp; [All releases](https://github.com/dgm21/LumeGX-Vista/releases) &nbsp; · &nbsp; [Report an issue](https://github.com/dgm21/LumeGX-Vista/issues)
 
 [English](#english) &nbsp; / &nbsp; [Español](#español) &nbsp; / &nbsp; [Português do Brasil](#português-do-brasil)
 
@@ -14,11 +14,12 @@
 
 ## English
 
-**New in 3.0.2** · [Release notes](https://github.com/dgm21/LumeGX-Vista/releases/tag/v3.0.2)
+**New in 3.0.3** · [Release notes](https://github.com/dgm21/LumeGX-Vista/releases/tag/v3.0.3)
 
-- Open **Tools** in Vista 3.0.1 and choose **Check now** to update. With checks enabled, 3.0.2 looks for updates on startup and hourly while Vista is open and the game is closed. Installation requires confirmation.
-- Under **Advanced**, turn off **Defer mesh pipelines** and restart the game if geometry disappears with LumeGX Beta 2.
-- The updated 16 GB profile uses Balanced DLSS when available, otherwise Balanced FSR. It keeps the selected resolution. Existing quality choices stay in place unless you apply the profile.
+- A dot marks tabs with changes. Gold outlines highlight **NEW** controls and pink outlines mark **UPDATED** ones. Click **×** to dismiss a badge without changing the setting. Vista remembers your choice locally.
+- In Vista 3.0.1 or 3.0.2, go to **Tools → Check now**. Confirm the Vista update to install it.
+
+![Preview of the Advanced and Tools controls together](Vista-en.png)
 
 **An unofficial launcher for [LumeGX RDNA 1](https://github.com/gabztoo/LumeGX-RDNA1).** Choose a console profile, adjust image quality, set up controls and follow development from one window. Built for the LumeGX 1.0.8 Beta 2 folder layout. You need your own game copy and an existing port installation.
 
@@ -41,36 +42,44 @@
 
 ## Español
 
-**Novedades de la 3.0.2** · Si usas Vista 3.0.1, abre **Herramientas → Buscar ahora**. La 3.0.2 comprueba las versiones al abrirse y cada hora con el juego cerrado. Si desaparecen objetos en la Beta 2, desactiva **Diferir la preparación de mallas** en **Avanzado** y reinicia el juego. El perfil de 16 GB actualizado conserva la resolución.
+**Novedades de la 3.0.3** · Un punto indica qué pestañas tienen novedades. El borde dorado señala un control **NUEVO** y el rosa, una **MEJORA**. Pulsa la **×** para quitar la marca sin cambiar el ajuste. Vista recuerda tu elección en este equipo.
+
+En Vista 3.0.1 o 3.0.2, abre **Herramientas → Buscar ahora** y confirma la actualización de Vista.
+
+![Vista conjunta de los controles de Avanzado y Herramientas](Vista-es.png)
 
 **Lanzador independiente para LumeGX RDNA 1 en Windows x64.** Necesitas tu propia copia del juego y una instalación del port con la estructura de LumeGX 1.0.8 Beta 2.
 
-1. Descarga el [ZIP de la comunidad](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.0.2/LumeGX-Vista-Community-3.0.2.zip), descomprímelo y cierra el juego y el lanzador.
+1. Descarga el [ZIP de la comunidad](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.0.3/LumeGX-Vista-Community-3.0.3.zip), descomprímelo y cierra el juego y el lanzador.
 2. Copia solo `LumeGX Vista.exe` junto a `LumeGX Launcher.exe`. Conserva el lanzador original y la carpeta `bin`.
 3. Abre Vista, selecciona el idioma arriba y revisa la carpeta en **Juego**. Vista utiliza tus ajustes actuales.
 
-En **Herramientas** (Ctrl+6) puedes elegir el canal estable o incluir betas del port. Cada instalación requiere confirmación. En **Comunidad** (Ctrl+7) puedes consultar cambios, forks e informes de otros usuarios. Desde la 3.0.0 hace falta copiar la 3.0.2 una vez para activar el canal propio de Vista.
+En **Herramientas** (Ctrl+6) puedes elegir el canal estable o incluir betas del port. Cada instalación requiere confirmación. En **Comunidad** (Ctrl+7) puedes consultar cambios, forks e informes de otros usuarios. Desde la 3.0.0 hace falta copiar la 3.0.3 una vez para activar el canal propio de Vista.
 
 ![Centro de actualizaciones en español](Updates.png)
 
 ## Português do Brasil
 
-**Novidades da 3.0.2** · No Vista 3.0.1, abra **Ferramentas → Procurar agora**. A versão 3.0.2 verifica atualizações ao abrir e a cada hora com o jogo fechado. Se objetos sumirem na Beta 2, desative **Adiar pipelines de malhas** em **Avançado** e reinicie o jogo. O perfil de 16 GB atualizado mantém a resolução.
+**Novidades da 3.0.3** · Um ponto indica as abas com novidades. A borda dourada identifica um controle **NOVO** e a rosa indica uma **MELHORIA**. Clique no **×** para ocultar o aviso sem mudar a opção. O Vista lembra sua escolha neste computador.
+
+No Vista 3.0.1 ou 3.0.2, abra **Ferramentas (Ctrl+6)**, procure atualizações e confirme a atualização do Vista.
+
+![Prévia dos controles de Avançado e Ferramentas](Vista-pt.png)
 
 **Launcher independente para LumeGX RDNA 1 no Windows x64.** Você precisa da sua cópia do jogo e de uma instalação do port com a estrutura do LumeGX 1.0.8 Beta 2.
 
-1. Baixe o [ZIP da comunidade](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.0.2/LumeGX-Vista-Community-3.0.2.zip), extraia os arquivos e feche o jogo e o launcher.
+1. Baixe o [ZIP da comunidade](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.0.3/LumeGX-Vista-Community-3.0.3.zip), extraia os arquivos e feche o jogo e o launcher.
 2. Copie apenas `LumeGX Vista.exe` para a pasta onde fica `LumeGX Launcher.exe`. Mantenha o launcher original e a pasta `bin`.
 3. Abra o Vista, escolha o idioma na barra superior e confira a pasta em **Jogo**. O Vista usa suas configurações atuais.
 
-Em **Ferramentas** (Ctrl+6), escolha o canal estável ou inclua betas do port. Cada instalação pede confirmação. Em **Comunidade** (Ctrl+7), acompanhe mudanças, forks e relatos de outros jogadores. Se você usa a versão 3.0.0, copie a 3.0.2 uma vez para ativar o canal de atualizações do Vista.
+Em **Ferramentas** (Ctrl+6), escolha o canal estável ou inclua betas do port. Cada instalação pede confirmação. Em **Comunidade** (Ctrl+7), acompanhe mudanças, forks e relatos de outros jogadores. Se você usa a versão 3.0.0, copie a 3.0.3 uma vez para ativar o canal de atualizações do Vista.
 
 ## Updates and privacy
 
 - The engine and the launcher have separate channels. Engine updates come from [gabztoo/LumeGX-RDNA1](https://github.com/gabztoo/LumeGX-RDNA1/releases). Vista updates come from [dgm21/LumeGX-Vista](https://github.com/dgm21/LumeGX-Vista/releases).
-- Startup checks can be disabled in Tools. The updater checks the SHA-256 supplied with the download. It saves affected files under `Vista-backups` before replacement. Keep that folder for rollback.
+- With checks enabled in Tools, Vista checks at startup and hourly while open with the game closed. Dismissed badges are stored locally in LumeVista.seen. The updater checks the SHA-256 supplied with the download. It saves affected files under `Vista-backups` before replacement. Keep that folder for rollback.
 - Community uses public GitHub data. Optional component downloads contact their providers. The translation link opens public release notes with Google Translate.
-- Screenshots show a 3.0.1 demonstration configuration. No game, engine, user settings or save files are distributed here. When reporting bugs, remove personal paths and identifiers from screenshots and logs.
+- The badge previews combine controls from two tabs in 3.0.3. Other screenshots show a 3.0.1 demonstration configuration. No game, engine, user settings or save files are distributed here. When reporting bugs, remove personal paths and identifiers from screenshots and logs.
 
 ## Source and credits
 

@@ -1,4 +1,4 @@
-# LumeGX Vista Community 3.0.2
+# LumeGX Vista Community 3.0.3
 
 Modified 2026-12-13. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
 v1.0.8-beta.2 (46b8b11101acf4144927a407ade528dba5e65c31), based on ka1qux/clancy-larp.
@@ -30,7 +30,7 @@ they control when building Vista. Set the environment variable before compiling.
     $env:VISTA_RELEASE_REPO = "OWNER/REPOSITORY"
 
 Set the Vista version in apps/larp-launcher/src/update.rs and apps/larp-launcher/build.rs.
-For example, for the next stable release, tag v3.0.3 and attach the complete
+For version 3.0.3, tag v3.0.3 and attach the complete
 distribution ZIP with corresponding source, LumeGX-Vista-3.0.3.exe, and
 LumeGX-Vista-3.0.3.exe.sha256. The checksum file must start with the hexadecimal
 SHA-256 of that EXE. The updater checks the configured repository's stable releases
@@ -48,3 +48,15 @@ previous version without starting the game.
 
 
 
+
+## Highlighting changes in a release
+
+In apps/larp-launcher/src/highlights.rs, add a FEATURES entry for each new
+or improved switch. Use its settings key and zero-based page, and record
+the Vista release in which the change was made. Keep an existing revision
+until that control changes again. Remove expired entries from the list.
+The initial set covers the two changes introduced in 3.0.2.
+For custom controls, reserve the badge area outside their hit targets and
+call show_feature after painting the control. Check the three languages.
+The launcher stores seen revisions locally in LumeVista.seen. Keep this
+file out of distribution packages.
