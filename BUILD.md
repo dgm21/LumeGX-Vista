@@ -1,0 +1,49 @@
+# LumeGX Vista Community 3.0.1
+
+Modified 2026-12-13. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
+v1.0.8-beta.1 (f90c9de2f21379dbee2653b2f7be931f4625d83c), based on ka1qux/clancy-larp.
+Changes include the Vista interface and assets, Spanish and Brazilian Portuguese
+localization, language selection, public GitHub activity, GPU-aware filtering, stable and beta channels, release history, backups and recovery.
+The workspace includes the launcher and its network helper. License GPL-3.0-or-later.
+See LICENSE and the distribution notices.
+
+## Build for Windows x64
+
+Install rustup, Visual Studio C++ Build Tools and the Windows SDK with rc.exe.
+Open PowerShell in this directory. The toolchain file selects Rust 1.98.1.
+Cargo downloads the dependencies pinned by Cargo.lock on the first build.
+
+    $env:VISTA_RELEASE_REPO = "dgm21/LumeGX-Vista"
+    $env:RUSTFLAGS = "--remap-path-prefix=$env:USERPROFILE=/rust --remap-path-prefix=$PWD=/build -C target-feature=+crt-static -C link-arg=/Brepro -C link-arg=/PDBALTPATH:%_PDB%"
+    cargo build --locked --release --target x86_64-pc-windows-msvc -p larp-launcher
+    cargo test --locked --release --target x86_64-pc-windows-msvc -p larp-launcher
+
+Copy target\x86_64-pc-windows-msvc\release\larp-launcher.exe to the LumeGX
+launcher folder as "LumeGX Vista.exe". Keep the original launcher.
+
+## Optional publisher channel
+
+The published build uses dgm21/LumeGX-Vista. The LumeGX engine channel always
+uses the upstream project. A distributor can pin a separate public GitHub repository
+they control when building Vista. Set the environment variable before compiling.
+
+    $env:VISTA_RELEASE_REPO = "OWNER/REPOSITORY"
+
+Set the Vista version in apps/larp-launcher/src/update.rs and apps/larp-launcher/build.rs.
+For example, for the next stable release, tag v3.0.2 and attach the complete
+distribution ZIP with corresponding source, LumeGX-Vista-3.0.2.exe, and
+LumeGX-Vista-3.0.2.exe.sha256. The checksum file must start with the hexadecimal
+SHA-256 of that EXE. The updater checks the configured repository's stable releases
+and replaces only the running Vista executable after confirmation. A checksum
+checks integrity. Publication access must be protected by the distributor.
+Existing builds without a pinned repository require one manual upgrade to opt in.
+
+## Verification
+
+The default tests use isolated temporary files. An optional integration test downloads
+the upstream beta package into a new temporary directory and restores a synthetic
+previous version without starting the game.
+
+    cargo test --locked --release --target x86_64-pc-windows-msvc -p larp-launcher github_beta_update_and_restore -- --ignored
+
+
