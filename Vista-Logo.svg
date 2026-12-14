@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256"><defs>
+<linearGradient id="sun" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffe585"/><stop offset=".35" stop-color="#ffac46"/><stop offset=".76" stop-color="#ff624c"/><stop offset="1" stop-color="#ff3367"/></linearGradient>
+<linearGradient id="wing" x1="0" y1="1" x2=".95" y2="0"><stop stop-color="#8a41fc"/><stop offset=".38" stop-color="#ff2182"/><stop offset=".7" stop-color="#ff465b"/><stop offset="1" stop-color="#ffae49"/></linearGradient>
+<linearGradient id="tail" x1="0" x2=".65" y1="0" y2="1"><stop stop-color="#ff3897"/><stop offset=".57" stop-color="#bd38fa"/><stop offset="1" stop-color="#6e44fd"/></linearGradient>
+<linearGradient id="pearl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".53" stop-color="#fffcfc"/><stop offset="1" stop-color="#ffdcf1"/></linearGradient>
+<linearGradient id="cta" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#ce1474"/><stop offset="1" stop-color="#ed3949"/></linearGradient>
+<clipPath id="bands"><path d="M56 0H224V84H56ZM56 91H224V104H56ZM56 112H224V122H56ZM56 130H224V137H56ZM56 146H224V150H56Z"/></clipPath>
+</defs><g transform="translate(22 2) skewX(-10)">
+<circle cx="126" cy="84" r="57" fill="url(#sun)" clip-path="url(#bands)"/>
+<path fill="url(#tail)" d="M-1 67H54L130 194L112 230L64 150H46L37 135H62L57 127H24L15 112H48L43 104H8L-1 89H34L30 82H-12Z"/>
+<path fill="#5922ae" d="M97.3 205L115 169L129 194L112 229Z" opacity=".4"/>
+<path fill="url(#wing)" d="M194 67H250L154 230H102Z"/>
+<path fill="#ffb196" d="M194 67H250L241 73H190.6Z"/>
+
+<path fill="#fff4be" transform="translate(198 32) scale(1.16)" d="M0 -20Q1 -2 17 0Q1 2 0 20Q-2 2 -17 0Q-2 -2 0 -20Z"/>
+</g></svg>

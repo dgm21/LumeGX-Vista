@@ -1,20 +1,24 @@
 <div align="center">
 
-# LumeGX Vista Community
+<img src="Vista-Banner.png" width="100%" alt="LumeGX Vista Community Launcher">
 
-**Windows x64 · RDNA 1 · English / Español / Português do Brasil**
+### An independent Windows launcher for LumeGX RDNA 1
 
-[**Download Vista 3.1.0 for Windows**](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.1.0/LumeGX-Vista-Community-3.1.0.zip) &nbsp; · &nbsp; [All releases](https://github.com/dgm21/LumeGX-Vista/releases) &nbsp; · &nbsp; [Report an issue](https://github.com/dgm21/LumeGX-Vista/issues)
+<a href="https://github.com/dgm21/LumeGX-Vista/releases/download/v3.1.0/LumeGX-Vista-Community-3.1.0.zip"><img width="344" src="Download-Vista.png" alt="Download Vista 3.1.0 for Windows x64"></a>
 
-[English](#english) &nbsp; / &nbsp; [Español](#español) &nbsp; / &nbsp; [Português do Brasil](#português-do-brasil)
+Windows x64 &nbsp; · &nbsp; Community ZIP &nbsp; · &nbsp; Requires an existing port installation
 
-![Vista home screen](Home.png)
+[**English**](#english) &nbsp; / &nbsp; [**Español**](#español) &nbsp; / &nbsp; [**Português do Brasil**](#português-do-brasil)
+
+[Release notes](https://github.com/dgm21/LumeGX-Vista/releases/tag/v3.1.0) &nbsp; · &nbsp; [All versions](https://github.com/dgm21/LumeGX-Vista/releases) &nbsp; · &nbsp; [Report an issue](https://github.com/dgm21/LumeGX-Vista/issues)
 
 </div>
 
+![Vista home screen](Home.png)
+
 ## English
 
-**New in 3.1.0** · [Release notes](https://github.com/dgm21/LumeGX-Vista/releases/tag/v3.1.0)
+### Community Lab · New in 3.1.0
 
 - Open **Community → Lab** with **Ctrl+8** to try [SonicRaT’s rat-speed](https://github.com/SonicRaT/LumeGX-RDNA1/commit/2d0f5907cdf52a08c047a23086387227fb162093) in a separate folder. **Play** on Home still starts your official port.
 - The [optional Lab ZIP](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.1.0/Vista-Lab-SonicRaT-2d0f590.zip) contains an experimental community build. Install it from the Lab or select the ZIP there. Vista checks its SHA-256. Third-party code runs with your Windows permissions. Only enable trusted local mods.
@@ -23,6 +27,8 @@
 
 ![Community Lab and manual save transfer](Lab-en.png)
 
+### Setup
+
 **An unofficial launcher for [LumeGX RDNA 1](https://github.com/gabztoo/LumeGX-RDNA1).** Choose a console profile, adjust image quality, set up controls and follow development from one window. Built for the LumeGX 1.0.8 Beta 2 folder layout. You need your own game copy and an existing port installation.
 
 1. Download the **Community ZIP** above and extract it to a new folder. Close your launcher and game.
@@ -30,6 +36,9 @@
 3. Open Vista, choose your language in the top bar and check the folder under **Game**. Vista uses your existing settings.
 
 **Upgrading from 3.0.0?** Copy the new executable once. Starting with 3.0.1, Vista can check this repository for its own releases. If you have a shortcut to an older copy, point it to the new EXE.
+
+<details>
+<summary><b>Explore settings and controls</b></summary>
 
 | Section | What you can do |
 | --- | --- |
@@ -42,9 +51,11 @@
 | --- | --- |
 | ![Quality settings in Portuguese](Quality.png) | ![Controller and keyboard settings](Controls.png) |
 
+</details>
+
 ## Español
 
-**Novedades de la 3.1.0**
+### Laboratorio de la comunidad · Nuevo en la 3.1.0
 
 - Abre **Comunidad → Laboratorio** con **Ctrl+8** para probar las mejoras de [SonicRaT](https://github.com/SonicRaT/LumeGX-RDNA1/commit/2d0f5907cdf52a08c047a23086387227fb162093) en una carpeta independiente. **Jugar** desde Inicio sigue abriendo el port oficial.
 - El [ZIP opcional](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.1.0/Vista-Lab-SonicRaT-2d0f590.zip) es una compilación experimental de la comunidad. Puedes instalarla desde el Laboratorio o elegir el ZIP allí. Vista verifica su SHA-256. El código de terceros se ejecuta con tus permisos de Windows. Activa solo mods de confianza.
@@ -52,6 +63,8 @@
 - Si tienes la 3.0.1 a la 3.0.4, abre **Herramientas → Buscar ahora** y elige Vista. Instalar el experimento es opcional.
 
 ![Laboratorio y transferencia manual de progreso](Lab-es.png)
+
+### Instalación
 
 **Lanzador independiente para LumeGX RDNA 1 en Windows x64.** Necesitas tu propia copia del juego y una instalación del port con la estructura de LumeGX 1.0.8 Beta 2.
 
@@ -61,11 +74,16 @@
 
 En **Herramientas** (Ctrl+6) puedes elegir el canal estable o incluir betas del port. Cada instalación requiere confirmación. En **Comunidad** (Ctrl+7) puedes consultar cambios, forks e informes de otros usuarios. Desde la 3.0.0 hace falta copiar la 3.1.0 una vez para activar el canal propio de Vista.
 
+<details>
+<summary><b>Ver el centro de actualizaciones</b></summary>
+
 ![Centro de actualizaciones en español](Updates.png)
+
+</details>
 
 ## Português do Brasil
 
-**Novidades da 3.1.0**
+### Laboratório da comunidade · Novo na versão 3.1.0
 
 - Abra **Comunidade → Laboratório** com **Ctrl+8** para testar as melhorias de [SonicRaT](https://github.com/SonicRaT/LumeGX-RDNA1/commit/2d0f5907cdf52a08c047a23086387227fb162093) em uma pasta separada. **Jogar** pela tela inicial continua abrindo o port oficial.
 - O [ZIP opcional](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.1.0/Vista-Lab-SonicRaT-2d0f590.zip) contém uma compilação experimental da comunidade. Instale pelo Laboratório ou selecione o ZIP ali. O Vista verifica o SHA-256. O código de terceiros é executado com suas permissões do Windows. Ative apenas mods confiáveis.
@@ -73,6 +91,8 @@ En **Herramientas** (Ctrl+6) puedes elegir el canal estable o incluir betas del 
 - Nas versões 3.0.1 a 3.0.4, procure atualizações em **Ferramentas** e escolha Vista. A instalação do experimento é opcional.
 
 ![Laboratório e transferência manual do progresso](Lab-pt.png)
+
+### Instalação
 
 **Launcher independente para LumeGX RDNA 1 no Windows x64.** Você precisa da sua cópia do jogo e de uma instalação do port com a estrutura do LumeGX 1.0.8 Beta 2.
 
@@ -95,5 +115,6 @@ Em **Ferramentas** (Ctrl+6), escolha o canal estável ou inclua betas do port. C
 
 Derived from [gabztoo/LumeGX-RDNA1](https://github.com/gabztoo/LumeGX-RDNA1) v1.0.8-beta.2 and the [Clancy launcher](https://github.com/ka1qux/clancy-larp). Vista adds a redesigned interface, AI-assisted illustrations, localization, community activity, version checks and recovery. Distributed without warranty.
 
-Intro and clipboard support adapted from [LumeGX PR #37 by devilchao0](https://github.com/gabztoo/LumeGX-RDNA1/pull/37).
+The optional Community Lab build is based on [SonicRaT’s rat-speed branch](https://github.com/SonicRaT/LumeGX-RDNA1/commit/2d0f5907cdf52a08c047a23086387227fb162093). Its source, license and build instructions are included in the separate Lab download.
 
+Intro and clipboard support adapted from [LumeGX PR #37 by devilchao0](https://github.com/gabztoo/LumeGX-RDNA1/pull/37).
