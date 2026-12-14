@@ -1,4 +1,4 @@
-# LumeGX Vista Community 3.1.0
+# LumeGX Vista Community 3.2.0
 
 Modified 2026-12-14. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
 v1.0.8-beta.2 (46b8b11101acf4144927a407ade528dba5e65c31), based on ka1qux/clancy-larp.
@@ -36,9 +36,9 @@ they control when building Vista. Set the environment variable before compiling.
     $env:VISTA_RELEASE_REPO = "OWNER/REPOSITORY"
 
 Set the Vista version in apps/larp-launcher/src/update.rs and apps/larp-launcher/build.rs.
-For version 3.1.0, tag v3.1.0 and attach the complete
-distribution ZIP with corresponding source, LumeGX-Vista-3.1.0.exe, and
-LumeGX-Vista-3.1.0.exe.sha256. The checksum file must start with the hexadecimal
+For version 3.2.0, tag v3.2.0 and attach the complete
+distribution ZIP with corresponding source, LumeGX-Vista-3.2.0.exe, and
+LumeGX-Vista-3.2.0.exe.sha256. The checksum file must start with the hexadecimal
 SHA-256 of that EXE. The updater checks the configured repository's stable releases
 and replaces only the running Vista executable after confirmation. A checksum
 checks integrity. Publication access must be protected by the distributor.
@@ -83,8 +83,26 @@ Test using VISTA_LAB_PACK set to the absolute archive path, then run
 
     cargo test --release --locked --target x86_64-pc-windows-msvc -p larp-launcher isolated_install_and_dry_run -- --ignored
 
-Review every new revision, refresh lab.rs and sonic.sha256 together and keep different
-trial data folders separate. Use --page 8 to open the Lab directly.
+## Signed SonicRaT engine channel
+
+Use --page 8 to open the Lab directly. The original verified 2d0f590 package is
+the initial install. After that, independent builds share the same trial profile
+and mods directory. Each build has a separate shader cache. An atomic state file
+selects the current and previous engines. Returning to the previous engine never
+rolls back saves. News and branch commits are informational only.
+
+The bundled manifest covers SonicRaT revision bdb4c1e8bd9f83b121325a6721d6c2f7ac799808.
+Attach Vista-Lab-SonicRaT-bdb4c1e.zip unchanged to v3.2.0, or place the archive
+beside the launcher. Publish the exact signed sonic-channel.json at the root of
+the configured publisher's main branch after verifying the asset. Future packages
+use increasing sequence numbers, a new full revision, and prerelease tags
+lab-sonic-2, lab-sonic-3 and so on. Only reviewed builds with compatible runtime
+paths should be signed. The signed payload contains schema 1, sequence, revision,
+bytes, sha256, files, and notes in Spanish, Brazilian Portuguese and English.
+Sign the UTF-8 payload with Ed25519. The launcher contains the public key only.
+The optional integration test signed_upgrade_rollback_and_damage expects
+VISTA_LAB_PACK and VISTA_LAB_UPDATE set to the absolute paths of the original
+and bundled ZIP files.
 ## Manual progress transfer
 
 With the game closed, Vista compares single-profile XGameSave data for title 7952987A
