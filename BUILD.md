@@ -1,11 +1,17 @@
-# LumeGX Vista Community 3.0.3
+# LumeGX Vista Community 3.0.4
 
-Modified 2026-12-13. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
+Modified 2026-12-14. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
 v1.0.8-beta.2 (46b8b11101acf4144927a407ade528dba5e65c31), based on ka1qux/clancy-larp.
 Changes include the Vista interface and assets, Spanish and Brazilian Portuguese
 localization, language selection, public GitHub activity, GPU-aware filtering, stable and beta channels, release history, backups and recovery.
 The workspace includes the launcher and its network helper. License GPL-3.0-or-later.
 See LICENSE and the distribution notices.
+
+Vista 3.0.4 adapts the launcher changes from gabztoo/LumeGX-RDNA1 PR #37
+by devilchao0 (merge 8aa8a1483fbf2c02f957e26546ad4133610008c7).
+The Game tab now has an opt-in skip-intro switch. Text fields support native
+clipboard paste. Advanced also has an explicit paste button.
+Vista adds per-release update buttons to the notification. Each action opens the existing confirmation step.
 
 ## Build for Windows x64
 
@@ -30,9 +36,9 @@ they control when building Vista. Set the environment variable before compiling.
     $env:VISTA_RELEASE_REPO = "OWNER/REPOSITORY"
 
 Set the Vista version in apps/larp-launcher/src/update.rs and apps/larp-launcher/build.rs.
-For version 3.0.3, tag v3.0.3 and attach the complete
-distribution ZIP with corresponding source, LumeGX-Vista-3.0.3.exe, and
-LumeGX-Vista-3.0.3.exe.sha256. The checksum file must start with the hexadecimal
+For version 3.0.4, tag v3.0.4 and attach the complete
+distribution ZIP with corresponding source, LumeGX-Vista-3.0.4.exe, and
+LumeGX-Vista-3.0.4.exe.sha256. The checksum file must start with the hexadecimal
 SHA-256 of that EXE. The updater checks the configured repository's stable releases
 and replaces only the running Vista executable after confirmation. A checksum
 checks integrity. Publication access must be protected by the distributor.
