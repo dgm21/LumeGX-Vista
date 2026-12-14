@@ -1,4 +1,4 @@
-# LumeGX Vista Community 3.0.4
+# LumeGX Vista Community 3.1.0
 
 Modified 2026-12-14. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
 v1.0.8-beta.2 (46b8b11101acf4144927a407ade528dba5e65c31), based on ka1qux/clancy-larp.
@@ -36,9 +36,9 @@ they control when building Vista. Set the environment variable before compiling.
     $env:VISTA_RELEASE_REPO = "OWNER/REPOSITORY"
 
 Set the Vista version in apps/larp-launcher/src/update.rs and apps/larp-launcher/build.rs.
-For version 3.0.4, tag v3.0.4 and attach the complete
-distribution ZIP with corresponding source, LumeGX-Vista-3.0.4.exe, and
-LumeGX-Vista-3.0.4.exe.sha256. The checksum file must start with the hexadecimal
+For version 3.1.0, tag v3.1.0 and attach the complete
+distribution ZIP with corresponding source, LumeGX-Vista-3.1.0.exe, and
+LumeGX-Vista-3.1.0.exe.sha256. The checksum file must start with the hexadecimal
 SHA-256 of that EXE. The updater checks the configured repository's stable releases
 and replaces only the running Vista executable after confirmation. A checksum
 checks integrity. Publication access must be protected by the distributor.
@@ -66,3 +66,32 @@ For custom controls, reserve the badge area outside their hit targets and
 call show_feature after painting the control. Check the three languages.
 The launcher stores seen revisions locally in LumeVista.seen. Keep this
 file out of distribution packages.
+## Optional Community Lab package
+
+Vista ships separately from the experimental engine. The reviewed source revision is
+https://github.com/SonicRaT/LumeGX-RDNA1/commit/2d0f5907cdf52a08c047a23086387227fb162093
+and the Windows x64 build uses the 1.0.7 layout. The optional archive includes
+the corresponding Source.zip, BUILD.txt and LICENSE. The installer extracts only
+bin/larp.exe and its bin/shader-replace directory. It copies dependencies from the
+existing port. No saves, mods or game files belong in either package.
+
+The lab ZIP is optional and its digest is pinned to this build. Place the original
+ZIP next to Vista or select it manually. To enable the in-app download, attach
+Vista-Lab-SonicRaT-2d0f590.zip unchanged to v3.1.0 on the configured Vista channel.
+The release feed and the list of forks cannot override the package URL or digest.
+Test using VISTA_LAB_PACK set to the absolute archive path, then run
+
+    cargo test --release --locked --target x86_64-pc-windows-msvc -p larp-launcher isolated_install_and_dry_run -- --ignored
+
+Review every new revision, refresh lab.rs and sonic.sha256 together and keep different
+trial data folders separate. Use --page 8 to open the Lab directly.
+## Manual progress transfer
+
+With the game closed, Vista compares single-profile XGameSave data for title 7952987A
+on both sides. A matching provider and committed manifests are required. The review
+shows changed SARC slots and Player revisions. Conflicting revisions require care
+because revision numbers alone cannot tell which story is further along.
+The transfer keeps official-only slots and SettingsProfileSettings. The restore action
+replaces the full saves directory. Both operations preserve the previous saves under
+Vista-Lab\Backups. The trial is read-only during transfer. No automatic synchronization.
+Run the progress and lab_interactions tests with the game closed.
