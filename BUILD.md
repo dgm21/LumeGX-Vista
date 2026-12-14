@@ -1,4 +1,4 @@
-# LumeGX Vista Community 3.2.0
+# LumeGX Vista Community 3.2.1
 
 Modified 2026-12-14. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
 v1.0.8-beta.2 (46b8b11101acf4144927a407ade528dba5e65c31), based on ka1qux/clancy-larp.
@@ -36,13 +36,21 @@ they control when building Vista. Set the environment variable before compiling.
     $env:VISTA_RELEASE_REPO = "OWNER/REPOSITORY"
 
 Set the Vista version in apps/larp-launcher/src/update.rs and apps/larp-launcher/build.rs.
-For version 3.2.0, tag v3.2.0 and attach the complete
-distribution ZIP with corresponding source, LumeGX-Vista-3.2.0.exe, and
-LumeGX-Vista-3.2.0.exe.sha256. The checksum file must start with the hexadecimal
+For version 3.2.1, tag v3.2.1 and attach the complete
+distribution ZIP with corresponding source, LumeGX-Vista-3.2.1.exe, and
+LumeGX-Vista-3.2.1.exe.sha256. The checksum file must start with the hexadecimal
 SHA-256 of that EXE. The updater checks the configured repository's stable releases
 and replaces only the running Vista executable after confirmation. A checksum
 checks integrity. Publication access must be protected by the distributor.
 Existing builds without a pinned repository require one manual upgrade to opt in.
+
+## Lab compatibility in 3.2.1
+
+Vista accepts 1.0.7, 1.0.8 and numbered betas of 1.0.8 including Beta 3.
+Other version lines require review. The Lab checks the layout, verifies the
+active engine and shaders and compares its runtime DLLs against the port before
+launch. Use --dry-run-lab to validate an existing trial without starting it.
+The optional signed engine package remains on the v3.2.0 release.
 
 ## Verification
 
