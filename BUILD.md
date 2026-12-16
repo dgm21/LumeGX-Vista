@@ -1,6 +1,6 @@
-# LumeGX Vista Community 3.2.1
+# LumeGX Vista Community 3.3.0
 
-Modified 2026-12-14. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
+Modified 2026-12-16. Standalone launcher workspace derived from gabztoo/LumeGX-RDNA1
 v1.0.8-beta.2 (46b8b11101acf4144927a407ade528dba5e65c31), based on ka1qux/clancy-larp.
 Changes include the Vista interface and assets, Spanish and Brazilian Portuguese
 localization, language selection, public GitHub activity, GPU-aware filtering, stable and beta channels, release history, backups and recovery.
@@ -20,7 +20,8 @@ Open PowerShell in this directory. The toolchain file selects Rust 1.98.1.
 Cargo downloads the dependencies pinned by Cargo.lock on the first build.
 
     $env:VISTA_RELEASE_REPO = "dgm21/LumeGX-Vista"
-    $env:RUSTFLAGS = "--remap-path-prefix=$env:USERPROFILE=/rust --remap-path-prefix=$PWD=/build -C target-feature=+crt-static -C link-arg=/Brepro -C link-arg=/PDBALTPATH:%_PDB%"
+    $env:CARGO_TARGET_DIR = "$PWD\target"
+    $env:RUSTFLAGS = "--remap-path-prefix=$env:USERPROFILE=/rust --remap-path-prefix=$PWD=/build --remap-path-prefix=$env:CARGO_TARGET_DIR=/target -C target-feature=+crt-static -C link-arg=/Brepro -C link-arg=/PDBALTPATH:%_PDB%"
     cargo build --locked --release --target x86_64-pc-windows-msvc -p larp-launcher
     cargo test --locked --release --target x86_64-pc-windows-msvc -p larp-launcher
 
@@ -36,15 +37,15 @@ they control when building Vista. Set the environment variable before compiling.
     $env:VISTA_RELEASE_REPO = "OWNER/REPOSITORY"
 
 Set the Vista version in apps/larp-launcher/src/update.rs and apps/larp-launcher/build.rs.
-For version 3.2.1, tag v3.2.1 and attach the complete
-distribution ZIP with corresponding source, LumeGX-Vista-3.2.1.exe, and
-LumeGX-Vista-3.2.1.exe.sha256. The checksum file must start with the hexadecimal
+For version 3.3.0, tag v3.3.0 and attach the complete
+distribution ZIP with corresponding source, LumeGX-Vista-3.3.0.exe, and
+LumeGX-Vista-3.3.0.exe.sha256. The checksum file must start with the hexadecimal
 SHA-256 of that EXE. The updater checks the configured repository's stable releases
 and replaces only the running Vista executable after confirmation. A checksum
 checks integrity. Publication access must be protected by the distributor.
 Existing builds without a pinned repository require one manual upgrade to opt in.
 
-## Lab compatibility in 3.2.1
+## Lab compatibility in 3.3.0
 
 Vista accepts 1.0.7, 1.0.8 and numbered betas of 1.0.8 including Beta 3.
 Other version lines require review. The Lab checks the layout, verifies the
@@ -121,3 +122,19 @@ The transfer keeps official-only slots and SettingsProfileSettings. The restore 
 replaces the full saves directory. Both operations preserve the previous saves under
 Vista-Lab\Backups. The trial is read-only during transfer. No automatic synchronization.
 Run the progress and lab_interactions tests with the game closed.
+
+
+## Chimera Lighting in Vista 3.3.0
+
+Chimera is optional and installs into Vista-Lab/Chimera. The Lab checks the SHA-256
+of Vista-Lab-Chimera-b2a13e8.zip and the embedded chimera.sha256 file list.
+The official installation supplies the runtime DLLs. Local copies of official saves
+and controls are made once. Copying mods requires a separate choice.
+Use --dry-run-chimera to verify the installed trial without running the game.
+Run the ignored chimera_clean_install test with VISTA_CHIMERA_PACK set to the absolute
+path of the package. Without this variable the test checks the public download.
+The engine archive includes its corresponding source and BUILD.txt.
+
+Chimera Lighting by SLKops, based on SonicRaT rat-speed and icy's Chimera work.
+https://github.com/SLKops/LumeGX-RDNA1/commit/b2a13e84f0653e7828e02a413cc22007d4329668
+https://github.com/SonicRaT/LumeGX-RDNA1/commit/b7980ff4e8c1040301e5bcf54d7f2c9e1fcdeb35
