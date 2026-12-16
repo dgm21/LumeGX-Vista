@@ -4,13 +4,13 @@
 
 ### An independent Windows launcher for LumeGX RDNA 1
 
-<a href="https://github.com/dgm21/LumeGX-Vista/releases/download/v3.2.1/LumeGX-Vista-Community-3.2.1.zip"><img width="344" src="Download-Vista.png" alt="Download Vista 3.2.1 for Windows x64"></a>
+<a href="https://github.com/dgm21/LumeGX-Vista/releases/download/v3.3.0/LumeGX-Vista-Community-3.3.0.zip"><img width="344" src="Download-Vista.png" alt="Download Vista 3.3.0 for Windows x64"></a>
 
 Windows x64 &nbsp; · &nbsp; Community ZIP &nbsp; · &nbsp; Requires an existing port installation
 
 [**English**](#english) &nbsp; / &nbsp; [**Español**](#español) &nbsp; / &nbsp; [**Português do Brasil**](#português-do-brasil)
 
-[Release notes](https://github.com/dgm21/LumeGX-Vista/releases/tag/v3.2.1) &nbsp; · &nbsp; [All versions](https://github.com/dgm21/LumeGX-Vista/releases) &nbsp; · &nbsp; [Report an issue](https://github.com/dgm21/LumeGX-Vista/issues)
+[Release notes](https://github.com/dgm21/LumeGX-Vista/releases/tag/v3.3.0) &nbsp; · &nbsp; [All versions](https://github.com/dgm21/LumeGX-Vista/releases) &nbsp; · &nbsp; [Report an issue](https://github.com/dgm21/LumeGX-Vista/issues)
 
 </div>
 
@@ -18,9 +18,11 @@ Windows x64 &nbsp; · &nbsp; Community ZIP &nbsp; · &nbsp; Requires an existing
 
 ## English
 
-### Vista 3.2.1 · LumeGX Beta 3
+### Vista 3.3.0 · Chimera Lighting
 
-**Play with SonicRaT** works again on LumeGX 1.0.8 Beta 3. The Lab recognizes numbered 1.0.8 betas and names missing runtime files. SonicRaT builds share the trial control profile. An extra controls.ini left by Vista 3.2.0 no longer blocks launch. Update Vista only. Keep your existing Lab installation.
+Open **Community → Lab → Install Chimera** to try [SLKops’ Chimera Lighting](https://github.com/SLKops/LumeGX-RDNA1/tree/b2a13e84f0653e7828e02a413cc22007d4329668) alongside SonicRaT. This optional build adds indirect lighting and changes water reflections on GPUs without ray tracing. The first install copies your official saves and controls once. Mods are opt-in. Chimera has its own cache and saves. To move progress back, close the game and review the transfer in the Lab. Vista backs up the official saves first. Raising the phone indoors can darken the background.
+
+[Offline installation](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.3.0/Vista-Lab-Chimera-b2a13e8.zip) · Place the unopened ZIP beside Vista before choosing Install Chimera.
 
 #### Independent SonicRaT updates
 
@@ -65,9 +67,11 @@ Vista checks a signed catalog for compatible builds. New commits appear as news 
 
 ## Español
 
-### Vista 3.2.1 · LumeGX Beta 3
+### Vista 3.3.0 · Chimera Lighting
 
-**Jugar con SonicRaT** vuelve a estar disponible en LumeGX 1.0.8 Beta 3. El Laboratorio reconoce las betas numeradas de 1.0.8 e indica qué archivo falta. Las versiones de SonicRaT comparten los controles de prueba. El archivo controls.ini adicional de Vista 3.2.0 ya no bloquea el inicio. Solo necesitas actualizar Vista. Conserva tu instalación del Laboratorio.
+Abre **Comunidad → Laboratorio → Instalar Chimera** para probar [Chimera Lighting de SLKops](https://github.com/SLKops/LumeGX-RDNA1/tree/b2a13e84f0653e7828e02a413cc22007d4329668) junto a SonicRaT. Esta opción añade iluminación indirecta y cambia los reflejos del agua en tarjetas sin trazado de rayos. La instalación copia una vez tus partidas y controles del port oficial. Los mods son opcionales. Chimera usa su propia caché y sus propias partidas. Para transferir el progreso, cierra el juego y revisa los cambios en el Laboratorio. Vista guarda primero una copia del oficial. En interiores, el fondo puede oscurecerse al levantar el móvil.
+
+[Instalación sin conexión](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.3.0/Vista-Lab-Chimera-b2a13e8.zip) · Pon el ZIP sin extraer junto a Vista antes de elegir Instalar Chimera.
 
 #### Actualizaciones independientes de SonicRaT
 
@@ -88,11 +92,11 @@ Vista consulta un catálogo firmado. Los cambios de código aparecen como notici
 
 **Lanzador independiente para LumeGX RDNA 1 en Windows x64.** Necesitas tu propia copia del juego y una instalación del port con la estructura de LumeGX 1.0.8 Beta 3.
 
-1. Descarga el [ZIP de la comunidad](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.2.1/LumeGX-Vista-Community-3.2.1.zip), descomprímelo y cierra el juego y el lanzador.
+1. Descarga el [ZIP de la comunidad](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.3.0/LumeGX-Vista-Community-3.3.0.zip), descomprímelo y cierra el juego y el lanzador.
 2. Copia solo `LumeGX Vista.exe` junto a `LumeGX Launcher.exe`. Conserva el lanzador original y la carpeta `bin`.
 3. Abre Vista, selecciona el idioma arriba y revisa la carpeta en **Juego**. Vista utiliza tus ajustes actuales.
 
-En **Herramientas** (Ctrl+6) puedes elegir el canal estable o incluir betas del port. Cada instalación requiere confirmación. En **Comunidad** (Ctrl+7) puedes consultar cambios, forks e informes de otros usuarios. Desde la 3.0.0 hace falta copiar la 3.2.1 una vez para activar el canal propio de Vista.
+En **Herramientas** (Ctrl+6) puedes elegir el canal estable o incluir betas del port. Cada instalación requiere confirmación. En **Comunidad** (Ctrl+7) puedes consultar cambios, forks e informes de otros usuarios. Desde la 3.0.0 hace falta copiar la 3.3.0 una vez para activar el canal propio de Vista.
 
 <details>
 <summary><b>Ver el centro de actualizaciones</b></summary>
@@ -103,9 +107,11 @@ En **Herramientas** (Ctrl+6) puedes elegir el canal estable o incluir betas del 
 
 ## Português do Brasil
 
-### Vista 3.2.1 · LumeGX Beta 3
+### Vista 3.3.0 · Chimera Lighting
 
-**Jogar com SonicRaT** voltou a ficar disponível no LumeGX 1.0.8 Beta 3. O Laboratório reconhece as betas numeradas da versão 1.0.8 e informa qual arquivo está faltando. As versões do SonicRaT compartilham os controles de teste. O arquivo controls.ini extra do Vista 3.2.0 deixou de bloquear a inicialização. Basta atualizar o Vista. Mantenha sua instalação do Laboratório.
+Abra **Comunidade → Laboratório → Instalar Chimera** para testar o [Chimera Lighting de SLKops](https://github.com/SLKops/LumeGX-RDNA1/tree/b2a13e84f0653e7828e02a413cc22007d4329668) ao lado do SonicRaT. Essa opção adiciona luz indireta e altera os reflexos da água em placas sem ray tracing. A instalação copia uma vez os saves e controles do port oficial. Os mods são opcionais. O Chimera usa cache e saves próprios. Para transferir o progresso, feche o jogo e confira as alterações no Laboratório. O Vista faz um backup do oficial antes. Em ambientes internos, o fundo pode escurecer ao levantar o celular.
+
+[Instalação offline](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.3.0/Vista-Lab-Chimera-b2a13e8.zip) · Coloque o ZIP sem extrair ao lado do Vista antes de escolher Instalar Chimera.
 
 #### Atualizações independentes do SonicRaT
 
@@ -126,11 +132,11 @@ O Vista consulta um catálogo assinado. Alterações no código aparecem como no
 
 **Launcher independente para LumeGX RDNA 1 no Windows x64.** Você precisa da sua cópia do jogo e de uma instalação do port com a estrutura do LumeGX 1.0.8 Beta 3.
 
-1. Baixe o [ZIP da comunidade](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.2.1/LumeGX-Vista-Community-3.2.1.zip), extraia os arquivos e feche o jogo e o launcher.
+1. Baixe o [ZIP da comunidade](https://github.com/dgm21/LumeGX-Vista/releases/download/v3.3.0/LumeGX-Vista-Community-3.3.0.zip), extraia os arquivos e feche o jogo e o launcher.
 2. Copie apenas `LumeGX Vista.exe` para a pasta onde fica `LumeGX Launcher.exe`. Mantenha o launcher original e a pasta `bin`.
 3. Abra o Vista, escolha o idioma na barra superior e confira a pasta em **Jogo**. O Vista usa suas configurações atuais.
 
-Em **Ferramentas** (Ctrl+6), escolha o canal estável ou inclua betas do port. Cada instalação pede confirmação. Em **Comunidade** (Ctrl+7), acompanhe mudanças, forks e relatos de outros jogadores. Se você usa a versão 3.0.0, copie a 3.2.1 uma vez para ativar o canal de atualizações do Vista.
+Em **Ferramentas** (Ctrl+6), escolha o canal estável ou inclua betas do port. Cada instalação pede confirmação. Em **Comunidade** (Ctrl+7), acompanhe mudanças, forks e relatos de outros jogadores. Se você usa a versão 3.0.0, copie a 3.3.0 uma vez para ativar o canal de atualizações do Vista.
 
 ## Updates and privacy
 
